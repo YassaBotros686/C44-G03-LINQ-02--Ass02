@@ -6,7 +6,7 @@ using static System.Net.Mime.MediaTypeNames;
 namespace Assignment
 {
     internal class Program
-    {
+    {                
         static void Main(string[] args)
         {
             #region LINQ - Aggregate Operators
